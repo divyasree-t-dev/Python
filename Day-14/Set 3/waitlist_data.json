@@ -1,0 +1,204 @@
+
+{
+    "course_prerequisites": {
+        "Python": [
+            "Programming Basics",
+            "Math"
+        ],
+        "Data Science": [
+            "Statistics",
+            "Python Basics"
+        ],
+        "Cloud Computing": [
+            "Networking",
+            "Linux"
+        ]
+    },
+    "seat_limits": {
+        "Python": 3,
+        "Data Science": 3,
+        "Cloud Computing": 2
+    },
+    "learners": [
+        {
+            "registration_id": "R001",
+            "name": "Ananya",
+            "course": "Python",
+            "senior": false,
+            "registered_at": "2026-12-01T09:00:00",
+            "score": 88,
+            "completed_courses": ["Programming Basics", "Math"]
+        },
+        {
+            "registration_id": "R002",
+            "name": "Bharath",
+            "course": "Python",
+            "senior": true,
+            "registered_at": "2026-12-01T09:05:00",
+            "score": 92,
+            "completed_courses": ["Programming Basics", "Math", "Python Basics"]
+        },
+        {
+            "registration_id": "R003",
+            "name": "Charu",
+            "course": "Data Science",
+            "senior": false,
+            "registered_at": "2026-12-01T09:10:00",
+            "score": 95,
+            "completed_courses": ["Statistics", "Python Basics"]
+        },
+        {
+            "registration_id": "R004",
+            "name": "Deepak",
+            "course": "Python",
+            "senior": true,
+            "registered_at": "2026-12-01T09:12:00",
+            "score": 85,
+            "completed_courses": ["Programming Basics", "Math"]
+        },
+        {
+            "registration_id": "R005",
+            "name": "Esha",
+            "course": "Data Science",
+            "senior": true,
+            "registered_at": "2026-12-01T09:15:00",
+            "score": 91,
+            "completed_courses": ["Statistics", "Python Basics", "SQL"]
+        },
+        {
+            "registration_id": "R006",
+            "name": "Farhan",
+            "course": "Cloud Computing",
+            "senior": false,
+            "registered_at": "2026-12-01T09:18:00",
+            "score": 78,
+            "completed_courses": ["Networking", "Linux"]
+        },
+        {
+            "registration_id": "R007",
+            "name": "Gita",
+            "course": "Python",
+            "senior": false,
+            "registered_at": "2026-12-01T09:20:00",
+            "score": 90,
+            "completed_courses": ["Programming Basics", "Math", "Python Basics"]
+        },
+        {
+            "registration_id": "R008",
+            "name": "Hari",
+            "course": "Data Science",
+            "senior": true,
+            "registered_at": "2026-12-01T09:22:00",
+            "score": 89,
+            "completed_courses": ["Statistics", "Python Basics"]
+        },
+        {
+            "registration_id": "R009",
+            "name": "Ira",
+            "course": "Cloud Computing",
+            "senior": true,
+            "registered_at": "2026-12-01T09:25:00",
+            "score": 93,
+            "completed_courses": ["Networking", "Linux", "Cloud Basics"]
+        },
+        {
+            "registration_id": "R010",
+            "name": "Jeeva",
+            "course": "Python",
+            "senior": false,
+            "registered_at": "2026-12-01T09:28:00",
+            "score": 84,
+            "completed_courses": ["Programming Basics", "Math"]
+        },
+        {
+            "registration_id": "R011",
+            "name": "Karan",
+            "course": "Data Science",
+            "senior": false,
+            "registered_at": "2026-12-01T09:30:00",
+            "score": 87,
+            "completed_courses": ["Statistics", "Python Basics"]
+        },
+        {
+            "registration_id": "R012",
+            "name": "Latha",
+            "course": "Cloud Computing",
+            "senior": true,
+            "registered_at": "2026-12-01T09:32:00",
+            "score": 96,
+            "completed_courses": ["Networking", "Linux"]
+        },
+        {
+            "registration_id": "R013",
+            "name": "Meena",
+            "course": "Python",
+            "senior": true,
+            "registered_at": "2026-12-01T09:35:00",
+            "score": 94,
+            "completed_courses": ["Programming Basics", "Math", "Python Basics"]
+        },
+        {
+            "registration_id": "R014",
+            "name": "Naveen",
+            "course": "Data Science",
+            "senior": false,
+            "registered_at": "2026-12-01T09:38:00",
+            "score": 82,
+            "completed_courses": ["Statistics"]
+        },
+        {
+            "registration_id": "R015",
+            "name": "Oviya",
+            "course": "Cloud Computing",
+            "senior": false,
+            "registered_at": "2026-12-01T09:40:00",
+            "score": 89,
+            "completed_courses": ["Networking", "Linux"]
+        },
+        {
+            "registration_id": "R016",
+            "name": "Bharath",
+            "course": "Python",
+            "senior": true,
+            "registered_at": "2026-12-01T09:45:00",
+            "score": 92,
+            "completed_courses": ["Programming Basics", "Math", "Python Basics"]
+        },
+        {
+            "registration_id": "R017",
+            "name": "Priya",
+            "course": "Data Science",
+            "senior": true,
+            "registered_at": "2026-12-01T09:48:00",
+            "score": 93,
+            "completed_courses": ["Statistics", "Python Basics", "SQL"]
+        },
+        {
+            "registration_id": "R018",
+            "name": "Rahul",
+            "course": "Cloud Computing",
+            "senior": false,
+            "registered_at": "2026-12-01T09:50:00",
+            "score": 80,
+            "completed_courses": ["Networking"]
+        },
+        {
+            "registration_id": "R019",
+            "name": "Sana",
+            "course": "Python",
+            "senior": false,
+            "registered_at": "2026-12-01T09:53:00",
+            "score": 91,
+            "completed_courses": ["Programming Basics", "Math"]
+        },
+        {
+            "registration_id": "R020",
+            "name": "Tarun",
+            "course": "Data Science",
+            "senior": false,
+            "registered_at": "2026-12-01T09:55:00",
+            "score": 86,
+            "completed_courses": ["Statistics", "Python Basics"]
+        }
+    ]
+}
