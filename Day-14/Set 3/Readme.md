@@ -1,4 +1,3 @@
-
 # Day 14 – Set 3: Course Waitlist Management System
 
 ## Project Description
