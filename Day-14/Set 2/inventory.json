@@ -1,0 +1,15 @@
+
+[
+    {"sku":"P001","name":"Wireless Mouse","category":"Accessories","stock":25,"price":599,"reorder_level":10},
+    {"sku":"P002","name":"USB Keyboard","category":"Accessories","stock":8,"price":899,"reorder_level":10},
+    {"sku":"P003","name":"HDMI Cable","category":"Accessories","stock":40,"price":299,"reorder_level":12},
+    {"sku":"P004","name":"Laptop Stand","category":"Accessories","stock":6,"price":1299,"reorder_level":8},
+    {"sku":"P005","name":"Webcam","category":"Accessories","stock":14,"price":1899,"reorder_level":5},
+    {"sku":"P006","name":"Notebook","category":"Stationery","stock":100,"price":60,"reorder_level":20},
+    {"sku":"P007","name":"Blue Pen Pack","category":"Stationery","stock":12,"price":120,"reorder_level":15},
+    {"sku":"P008","name":"Whiteboard Marker","category":"Stationery","stock":4,"price":80,"reorder_level":10},
+    {"sku":"P009","name":"A4 Paper Ream","category":"Stationery","stock":35,"price":280,"reorder_level":10},
+    {"sku":"P010","name":"Stapler","category":"Stationery","stock":9,"price":150,"reorder_level":10},
+    {"sku":"P011","name":"SSD 1TB","category":"Storage","stock":7,"price":6499,"reorder_level":5},
+    {"sku":"P012","name":"USB Drive 64GB","category":"Storage","stock":30,"price":699,"reorder_level":10}
+]

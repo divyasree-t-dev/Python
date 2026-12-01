@@ -1,0 +1,18 @@
+
+[
+    {
+        "supplier_id": "S001",
+        "name": "TechSource Supplies",
+        "city": "Chennai"
+    },
+    {
+        "supplier_id": "S002",
+        "name": "OfficeMart Distributors",
+        "city": "Bengaluru"
+    },
+    {
+        "supplier_id": "S003",
+        "name": "Digital World Traders",
+        "city": "Hyderabad"
+    }
+]
