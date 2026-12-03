@@ -1,0 +1,16 @@
+PAYMENT PROCESSING SUMMARY
+=============================================
+Total records processed: 200
+Successful payments: 184
+Failed payments: 16
+
+FAILURES PER ERROR TYPE
+------------------------------
+InvalidAmountError: 16
+
+TOTAL AMOUNT PER PAYMENT MODE
+------------------------------
+UPI: Rs. 298738.42
+Card: Rs. 268718.72
+Cash: Rs. 157947.77
+NetBanking: Rs. 208842.09

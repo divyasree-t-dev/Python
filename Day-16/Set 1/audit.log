@@ -1,0 +1,204 @@
+PAYMENT PROCESSING AUDIT LOG
+==================================================
+SUCCESS: PAY001 | Amount: 6430.33
+SUCCESS: PAY002 | Amount: 7441.35
+SUCCESS: PAY003 | Amount: 2309.79
+SUCCESS: PAY004 | Amount: 6799.32
+SUCCESS: PAY005 | Amount: 5945.88
+SUCCESS: PAY006 | Amount: 394.99
+SUCCESS: PAY007 | Amount: 2403.34
+SUCCESS: PAY008 | Amount: 5656.33
+SUCCESS: PAY009 | Amount: 2282.36
+SUCCESS: PAY010 | Amount: 8113.36
+SUCCESS: PAY011 | Amount: 7612.19
+SUCCESS: PAY012 | Amount: 7011.58
+SUCCESS: PAY013 | Amount: 2850.93
+SUCCESS: PAY014 | Amount: 9576.41
+SUCCESS: PAY015 | Amount: 1111.88
+SUCCESS: PAY016 | Amount: 1057.49
+SUCCESS: PAY017 | Amount: 6076.89
+SUCCESS: PAY018 | Amount: 7324.34
+SUCCESS: PAY019 | Amount: 9733.85
+SUCCESS: PAY020 | Amount: 880.12
+SUCCESS: PAY021 | Amount: 8311.11
+SUCCESS: PAY022 | Amount: 5815.79
+SUCCESS: PAY023 | Amount: 553.66
+SUCCESS: PAY024 | Amount: 7753.38
+INVALID AMOUNT: {'payment_id': 'PAY025', 'customer': 'Customer25', 'amount': 'invalid', 'mode': 'UPI'}
+SUCCESS: PAY026 | Amount: 3863.25
+SUCCESS: PAY027 | Amount: 6393.28
+SUCCESS: PAY028 | Amount: 1710.28
+SUCCESS: PAY029 | Amount: 2174.12
+INVALID AMOUNT: {'payment_id': 'PAY030', 'customer': 'Customer30', 'amount': '-500', 'mode': 'UPI'}
+SUCCESS: PAY031 | Amount: 6130.4
+SUCCESS: PAY032 | Amount: 5387.98
+SUCCESS: PAY033 | Amount: 1717.68
+SUCCESS: PAY034 | Amount: 2772.48
+SUCCESS: PAY035 | Amount: 6877.68
+SUCCESS: PAY036 | Amount: 2367.58
+SUCCESS: PAY037 | Amount: 8069.95
+SUCCESS: PAY038 | Amount: 2750.63
+SUCCESS: PAY039 | Amount: 9140.05
+INVALID AMOUNT: {'payment_id': 'PAY040', 'customer': 'Customer40', 'amount': '0', 'mode': 'Cash'}
+SUCCESS: PAY041 | Amount: 4016.76
+SUCCESS: PAY042 | Amount: 1514.43
+SUCCESS: PAY043 | Amount: 2541.61
+SUCCESS: PAY044 | Amount: 7495.44
+SUCCESS: PAY045 | Amount: 8988.45
+SUCCESS: PAY046 | Amount: 3683.76
+SUCCESS: PAY047 | Amount: 5144.31
+SUCCESS: PAY048 | Amount: 7582.24
+SUCCESS: PAY049 | Amount: 1613.13
+INVALID AMOUNT: {'payment_id': 'PAY050', 'customer': 'Customer50', 'amount': 'invalid', 'mode': 'Cash'}
+SUCCESS: PAY051 | Amount: 6004.45
+SUCCESS: PAY052 | Amount: 3878.03
+SUCCESS: PAY053 | Amount: 5338.23
+SUCCESS: PAY054 | Amount: 6834.81
+SUCCESS: PAY055 | Amount: 6848.93
+SUCCESS: PAY056 | Amount: 7709.13
+SUCCESS: PAY057 | Amount: 1204.37
+SUCCESS: PAY058 | Amount: 1665.76
+SUCCESS: PAY059 | Amount: 9542.78
+INVALID AMOUNT: {'payment_id': 'PAY060', 'customer': 'Customer60', 'amount': '-500', 'mode': 'Card'}
+SUCCESS: PAY061 | Amount: 5126.05
+SUCCESS: PAY062 | Amount: 8718.13
+SUCCESS: PAY063 | Amount: 8432.53
+SUCCESS: PAY064 | Amount: 1613.11
+SUCCESS: PAY065 | Amount: 5439.85
+SUCCESS: PAY066 | Amount: 6029.55
+SUCCESS: PAY067 | Amount: 292.82
+SUCCESS: PAY068 | Amount: 8799.35
+SUCCESS: PAY069 | Amount: 2470.58
+SUCCESS: PAY070 | Amount: 8792.3
+SUCCESS: PAY071 | Amount: 947.97
+SUCCESS: PAY072 | Amount: 8178.63
+SUCCESS: PAY073 | Amount: 1371.08
+SUCCESS: PAY074 | Amount: 9473.8
+INVALID AMOUNT: {'payment_id': 'PAY075', 'customer': 'Customer75', 'amount': 'invalid', 'mode': 'Cash'}
+SUCCESS: PAY076 | Amount: 9647.19
+SUCCESS: PAY077 | Amount: 7158.19
+SUCCESS: PAY078 | Amount: 9951.98
+SUCCESS: PAY079 | Amount: 4437.19
+INVALID AMOUNT: {'payment_id': 'PAY080', 'customer': 'Customer80', 'amount': '0', 'mode': 'Card'}
+SUCCESS: PAY081 | Amount: 733.86
+SUCCESS: PAY082 | Amount: 5924.26
+SUCCESS: PAY083 | Amount: 5925.56
+SUCCESS: PAY084 | Amount: 802.83
+SUCCESS: PAY085 | Amount: 2366.52
+SUCCESS: PAY086 | Amount: 8610.39
+SUCCESS: PAY087 | Amount: 5190.15
+SUCCESS: PAY088 | Amount: 6722.88
+SUCCESS: PAY089 | Amount: 5438.42
+INVALID AMOUNT: {'payment_id': 'PAY090', 'customer': 'Customer90', 'amount': '-500', 'mode': 'Cash'}
+SUCCESS: PAY091 | Amount: 8094.22
+SUCCESS: PAY092 | Amount: 1033.83
+SUCCESS: PAY093 | Amount: 3607.55
+SUCCESS: PAY094 | Amount: 4723.54
+SUCCESS: PAY095 | Amount: 6766.31
+SUCCESS: PAY096 | Amount: 700.07
+SUCCESS: PAY097 | Amount: 8025.87
+SUCCESS: PAY098 | Amount: 2561.7
+SUCCESS: PAY099 | Amount: 5409.23
+INVALID AMOUNT: {'payment_id': 'PAY100', 'customer': 'Customer100', 'amount': 'invalid', 'mode': 'NetBanking'}
+SUCCESS: PAY101 | Amount: 4680.02
+SUCCESS: PAY102 | Amount: 4486.99
+SUCCESS: PAY103 | Amount: 600.82
+SUCCESS: PAY104 | Amount: 9693.06
+SUCCESS: PAY105 | Amount: 1746.48
+SUCCESS: PAY106 | Amount: 4865.45
+SUCCESS: PAY107 | Amount: 9034.18
+SUCCESS: PAY108 | Amount: 3851.83
+SUCCESS: PAY109 | Amount: 2725.51
+SUCCESS: PAY110 | Amount: 2923.97
+SUCCESS: PAY111 | Amount: 1632.49
+SUCCESS: PAY112 | Amount: 2255.24
+SUCCESS: PAY113 | Amount: 5833.88
+SUCCESS: PAY114 | Amount: 7504.96
+SUCCESS: PAY115 | Amount: 596.41
+SUCCESS: PAY116 | Amount: 5078.22
+SUCCESS: PAY117 | Amount: 663.11
+SUCCESS: PAY118 | Amount: 8528.29
+SUCCESS: PAY119 | Amount: 5990.85
+INVALID AMOUNT: {'payment_id': 'PAY120', 'customer': 'Customer120', 'amount': '-500', 'mode': 'Card'}
+SUCCESS: PAY121 | Amount: 5831.3
+SUCCESS: PAY122 | Amount: 6231.88
+SUCCESS: PAY123 | Amount: 6607.99
+SUCCESS: PAY124 | Amount: 9353.59
+INVALID AMOUNT: {'payment_id': 'PAY125', 'customer': 'Customer125', 'amount': 'invalid', 'mode': 'NetBanking'}
+SUCCESS: PAY126 | Amount: 2462.99
+SUCCESS: PAY127 | Amount: 1395.69
+SUCCESS: PAY128 | Amount: 4626.52
+SUCCESS: PAY129 | Amount: 192.22
+SUCCESS: PAY130 | Amount: 825.28
+SUCCESS: PAY131 | Amount: 5108.26
+SUCCESS: PAY132 | Amount: 9339.27
+SUCCESS: PAY133 | Amount: 8804.78
+SUCCESS: PAY134 | Amount: 2921.38
+SUCCESS: PAY135 | Amount: 8354.08
+SUCCESS: PAY136 | Amount: 6155.61
+SUCCESS: PAY137 | Amount: 6711.85
+SUCCESS: PAY138 | Amount: 9324.38
+SUCCESS: PAY139 | Amount: 9395.41
+SUCCESS: PAY140 | Amount: 2718.21
+SUCCESS: PAY141 | Amount: 7449.93
+SUCCESS: PAY142 | Amount: 2796.25
+SUCCESS: PAY143 | Amount: 7204.36
+SUCCESS: PAY144 | Amount: 6906.22
+SUCCESS: PAY145 | Amount: 5103.55
+SUCCESS: PAY146 | Amount: 9062.83
+SUCCESS: PAY147 | Amount: 1013.75
+SUCCESS: PAY148 | Amount: 8310.55
+SUCCESS: PAY149 | Amount: 135.1
+INVALID AMOUNT: {'payment_id': 'PAY150', 'customer': 'Customer150', 'amount': 'invalid', 'mode': 'NetBanking'}
+SUCCESS: PAY151 | Amount: 1699.66
+SUCCESS: PAY152 | Amount: 5561.64
+SUCCESS: PAY153 | Amount: 5652.98
+SUCCESS: PAY154 | Amount: 844.91
+SUCCESS: PAY155 | Amount: 5501.34
+SUCCESS: PAY156 | Amount: 5866.84
+SUCCESS: PAY157 | Amount: 4354.89
+SUCCESS: PAY158 | Amount: 3151.76
+SUCCESS: PAY159 | Amount: 8999.35
+INVALID AMOUNT: {'payment_id': 'PAY160', 'customer': 'Customer160', 'amount': '0', 'mode': 'UPI'}
+SUCCESS: PAY161 | Amount: 3601.42
+SUCCESS: PAY162 | Amount: 9740.99
+SUCCESS: PAY163 | Amount: 9265.06
+SUCCESS: PAY164 | Amount: 8659.6
+SUCCESS: PAY165 | Amount: 8826.02
+SUCCESS: PAY166 | Amount: 1875.67
+SUCCESS: PAY167 | Amount: 7845.63
+SUCCESS: PAY168 | Amount: 8042.13
+SUCCESS: PAY169 | Amount: 2741.38
+SUCCESS: PAY170 | Amount: 3887.16
+SUCCESS: PAY171 | Amount: 8600.07
+SUCCESS: PAY172 | Amount: 2075.77
+SUCCESS: PAY173 | Amount: 3561.62
+SUCCESS: PAY174 | Amount: 2306.94
+INVALID AMOUNT: {'payment_id': 'PAY175', 'customer': 'Customer175', 'amount': 'invalid', 'mode': 'NetBanking'}
+SUCCESS: PAY176 | Amount: 8657.09
+SUCCESS: PAY177 | Amount: 3576.35
+SUCCESS: PAY178 | Amount: 6827.23
+SUCCESS: PAY179 | Amount: 9398.45
+INVALID AMOUNT: {'payment_id': 'PAY180', 'customer': 'Customer180', 'amount': '-500', 'mode': 'NetBanking'}
+SUCCESS: PAY181 | Amount: 1867.82
+SUCCESS: PAY182 | Amount: 478.75
+SUCCESS: PAY183 | Amount: 3522.3
+SUCCESS: PAY184 | Amount: 4420.3
+SUCCESS: PAY185 | Amount: 3913.43
+SUCCESS: PAY186 | Amount: 2621.75
+SUCCESS: PAY187 | Amount: 116.74
+SUCCESS: PAY188 | Amount: 3705.79
+SUCCESS: PAY189 | Amount: 9493.86
+SUCCESS: PAY190 | Amount: 6269.24
+SUCCESS: PAY191 | Amount: 7225.57
+SUCCESS: PAY192 | Amount: 5120.51
+SUCCESS: PAY193 | Amount: 3329.21
+SUCCESS: PAY194 | Amount: 5588.68
+SUCCESS: PAY195 | Amount: 4262.42
+SUCCESS: PAY196 | Amount: 6805.45
+SUCCESS: PAY197 | Amount: 6193.6
+SUCCESS: PAY198 | Amount: 4120.14
+SUCCESS: PAY199 | Amount: 3108.36
+INVALID AMOUNT: {'payment_id': 'PAY200', 'customer': 'Customer200', 'amount': 'invalid', 'mode': 'NetBanking'}
+
+Audit processing completed.
