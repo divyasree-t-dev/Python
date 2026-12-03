@@ -1,0 +1,17 @@
+COMPREHENSION VS EXPLICIT LOOP
+========================================
+Total lines: 100000
+
+Comprehension:
+Errors found: 49938
+Time: 0.015806 seconds
+Peak memory: 433.95 KB
+
+Explicit Loop:
+Errors found: 49938
+Time: 0.044334 seconds
+Peak memory: 433.95 KB
+
+Comparison:
+Comprehensions are concise and readable for simple filtering.
+Explicit loops are easier to debug and better for complex processing.
